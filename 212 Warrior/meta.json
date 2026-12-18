@@ -1,0 +1,28 @@
+{
+  "title": "212 Warrior",
+  "description": "",
+  "tags": [],
+  "sourceFile": "212 Warrior.mp4",
+  "segmentTime": 4,
+  "subtitles": [
+    {
+      "id": "indonesian",
+      "lang": "id",
+      "label": "Indonesia",
+      "file": "subs/indonesian.vtt",
+      "sourceFile": "212 Warrior.Indonesian.srt",
+      "cues": 1347,
+      "default": true
+    },
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "212 Warrior.English.srt",
+      "cues": 797,
+      "default": false
+    }
+  ],
+  "createdAt": "2026-12-18T03:05:49Z"
+}
